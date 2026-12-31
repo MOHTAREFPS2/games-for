@@ -1,0 +1,7 @@
+.secret_key
+bot_logs.txt
+teams_db.json
+teams_db.json.tmp
+__pycache__/
+*.pyc
+.DS_Store
